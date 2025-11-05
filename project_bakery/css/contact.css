@@ -1,0 +1,323 @@
+
+body{
+    width: 90%;
+    min-width: 800px;
+    max-width: 1200px;
+    margin: auto;
+    background-image: url(../images/background/Polka\ dots.png);
+    border: #7C4B36 8px solid;
+    border-radius: 10px;
+}
+
+
+li{
+    font-size: larger;
+}
+
+
+h1{
+    font-size: x-large;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    color: #7C4B36; 
+}
+
+.Divider{
+    display: block;
+    width: 50%;
+    margin: auto;
+}
+
+.Frosting{
+    display: block;
+    width: 100%;
+    margin: auto;
+}
+
+
+
+/* Top area */
+
+
+
+.Logo{
+    width: 5%;
+    margin: auto;
+    display: block;
+}
+
+.Ribbon{
+    width: 50%;
+    margin: auto;
+    display: block;
+}
+
+
+
+/* Header Logo */
+
+
+
+header{
+    margin: 0px;
+}
+
+.Top{
+    width: 100%;
+    margin-bottom: 0px;
+    padding: 0px;
+    background-color: #FFEBF9;
+}
+
+.Header{
+    width: 100%;
+    margin-bottom: -22px;
+    padding: 0px;
+}
+
+
+
+/* Navigation */
+
+
+
+nav ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    list-style-type: none;
+    padding: 10px;
+    background-color: #fef8fc;
+    width: 100%x;
+}
+
+nav ul li{
+    margin: 15px;
+    width: 80%;
+    font-weight: bold;
+    font-size: larger;
+    color: #FFEBF9;
+    text-align: center;
+    background-color: #835a50;
+    border-radius: 15px;
+    font-weight: lighter;
+}
+
+nav ul a{
+    color: #fef8fc;
+    font-size: larger;
+    text-decoration: none;
+}
+
+
+/* Form */
+
+.Form h1{
+    text-align: center;
+}
+
+.Form{
+    margin-top: 35px;
+}
+
+.form{
+    padding-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 90%;
+    background-color: #fef8fc;
+    margin: auto;
+}
+
+form{
+    border-radius: 20px;
+    width: 90%;
+    margin-top: 40px;
+    background-color: #fef8fc;
+    margin: auto;
+}
+
+input[type="submit"]{
+    border-radius: 10px;
+}
+
+legend #Contact{
+    width: 10%;
+}
+
+legend{
+    font-size: x-large;
+    font-weight: bold;
+    padding: 7px;
+    color: white;
+    width: 80%;
+    background-color: #7C4B36;
+    border-radius: 15px;
+    text-align: center;
+    border: none;
+}
+
+
+label{
+    text-align: left;
+}
+
+.Fieldset{
+    height: 100%;
+    border: none;
+    margin: auto;
+}
+
+fieldset{
+    border: none;
+}
+
+ul{
+    padding-left: 0px;
+    list-style-type: none;
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+.Contact-preference{
+    margin-top: 15px;
+    text-align: center;
+}
+
+
+/* Leave a comment section */
+
+.Comments .textInputs{
+    display: grid;
+    column-gap: 40px;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 25px;
+}
+
+.Comments{
+    margin-top: 30px;
+}
+
+.Inputs{
+    text-align: right;
+    display: grid;
+    margin-left: 27%;
+    grid-template-columns: 1fr 2fr;
+}
+
+#Images div{
+    margin-top: 30px;
+
+}
+
+#Images{
+    width: 100%;
+    margin: auto;
+    display: block;
+    text-align: center;
+}
+
+
+#Images img{
+    width: 11%;
+    object-fit: cover;
+    margin: auto
+}
+
+textarea{
+    width: 70%;
+    height: 90%;
+}
+
+.Button{
+    text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 0px;
+    width: 30%;
+    margin: auto;
+}
+
+button{
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: large;
+    color: #53322a;
+    background-color: #F9D5DC;
+    border: 0px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.Button img{
+    display: block;
+    margin: auto;
+    width: 50%;
+}
+
+
+
+/* Footer */
+
+
+
+.Footer{
+    margin: auto;
+    display: grid;
+    width: auto;
+    grid-template-columns: 3fr 1fr 3fr;
+    padding: 20px;
+}
+
+footer{
+    margin-top: 30px;
+    background-color: #fef8fc;
+}
+
+.Footer ul{
+    text-align: center;
+    list-style-type: none;
+    padding: 0px;
+}
+
+.Footer h2{
+    color: #7C4B36;
+    text-align: center;
+}
+
+footer p{
+    text-align: center;
+}
+
+footer .Divider{
+    width: 40%;
+    margin: auto;
+    display: block;
+    padding-bottom: 20px;
+}
+
+footer .Donut{
+    margin-top: 20px;
+    width: 100%;
+}
+
+
+footer a{
+    text-decoration: none;
+    color: black;
+}
+
+
+/* Javascript */
+
+
+
+noscript{
+    font-size: xx-large;
+    text-align: center;
+    margin: auto;
+    font-weight: bold;
+    width: 90%;
+    background-color: white;
+}
+
+

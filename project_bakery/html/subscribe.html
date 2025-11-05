@@ -1,0 +1,164 @@
+<!-- Anisa Salsabila, 60305460 
+    Project, Subscribe-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form of Sweet Bakery</title>
+    <link rel="stylesheet" href="../css/subscribe.css">
+
+    <style>
+        html{
+            background-image: url(../images/background/pink\ bg.png);
+        }
+    </style>
+
+</head>
+<body>
+    <section class="Top">
+        <header>
+            <img class="Ribbon" src="../images/ribbon divider.png" alt="Ribbon Divider Decoration">
+            <img class="Header" src="../images/header.png" alt="The main logo of Sweet Bakery">
+        </header>
+    </section>
+
+
+    <nav>
+        <ul>
+            <li><a href="../html/homepage.html">Home</a></li>
+            <li><a href="../html/product.html">Products</a></li>
+            <li><a href="../html/subscribe.html">Subscribe</a></li>
+            <li><a href="../html/contact.html">Contact Us</a></li>
+            <li><a href="../html/FAQs.html">FAQs</a></li>
+        </ul>
+    </nav>
+
+
+    <section class="Form">
+        <form onsubmit="return validation_Form();" method="POST" action="https://sit.udst.edu.qa/processform.php">
+           <div>
+           <fieldset class="Fieldset">
+                 <legend>User Details</legend>
+                 <div class="Inputs">
+                    <label for="Your name">Your full name</label>
+                    <input type="text" name="fullname" id="fullname" placeholder="full name" onblur="validation_Name()"> 
+                    <span id="errorMsgName"></span>
+                 </div>
+                 <div class="Inputs">
+                    <label for="Your username">Your username</label>
+                    <input type="text" name="username" id="username" placeholder="username" onblur="validation_User()"> 
+                    <span id="errorMsgUser"></span>
+                 </div>
+                 <div class="Inputs">
+                    <label for="Your password">Your password</label>
+                    <input type="password" name="pass" id="pass" placeholder="password" onblur="validation_Password()"> 
+                    <span id="errorMsgPassword"></span>
+                 </div>
+                 <div class="Inputs">
+                    <label for="Your password">Confirm your password</label>
+                    <input type="password" name="confirmpass" id="confirmpass" placeholder="password" onblur="validation_ConfirmationPassword()"> 
+                    <span id="errorMsgConfirmPassword"></span>
+                 </div>
+                 <div class="Inputs">
+                    <label for="Your email">Your e-mail</label>
+                    <input type="email" name="email" id="email" placeholder="example@gmail.com" onblur="validation_Email()"> 
+                    <span id="errorMsgEmail"></span>
+                 </div>
+                 <div class="Inputs">
+                    <label for="Your email">Confirm your e-mail</label>
+                    <input type="email" name="confirmemail" id="confirmemail" placeholder="example@gmail.com" onblur="validation_ConfirmationEmail()"> 
+                    <span id="errorMsgConfirmEmail"></span>
+                 </div>
+                 <div class="Inputs">
+                    <label for="Your number">Your phone number</label>
+                    <input type="tel" name="number" id="number" onblur="validation_Number()" value="+974"> 
+                    <span id="errorMsgNumber"></span>
+                 </div>
+                 <div class="Inputs">
+                    <label for="Your date of birth">Your date of birth</label>
+                    <input type="date" name="date" id="date" onblur="validation_DOB()"> 
+                    <span id="errorMsgDoB"></span>
+                 </div>
+                 <div class="Inputs">
+                    <label for="Your age">Your age</label>
+                    <input type="number" name="age" id="age" onblur="validation_Age()" min="6" max="100"> 
+                    <span id="errorMsgAge"></span>
+                 </div>
+            </fieldset>
+            <fieldset>
+                <legend>Address Details</legend>   
+                <div class="Inputs">
+                    <label for="blgno">Building Number</label>
+                    <input type="number" name="blgno" id="blgno" min="01" max="30" step="01" onblur="validation_Building()">
+                    <span id="errorMsgBlg"></span>
+                </div>              
+                <div class="Inputs">
+                   <label for="street">Your street</label>
+                   <input type="text" name="street" id="street" onblur="validation_Street()">  
+                   <span id="errorMsgStreet"></span>
+                </div>
+                <div class="Inputs">
+                    <label for="City">City name</label>
+                    <select name="city" id="city">
+                        <option value="doha">Doha</option>
+                        <option value="alKhor">Al Khor</option>
+                        <option value="alWakra">Al Wakra</option>
+                        <option value="lusail">Lusail</option>
+                    </select>
+                </div>  
+               <div id="Deco">
+                   <img src="../images/bow divider.png" alt="Pink bow divider decoration">
+               </div>
+               <div class="Inputs">
+                   <label for="subscription">Subscribe to the newsletter?</label>
+                   <input type="radio" name="subscription" id="subscription">
+               </div>  
+               <div class="Button">
+                <button type="submit">Submit</button>
+                <img  src="../images/products/chocolate with heart frosting.png" alt="Chocolate donut with pink hearted glaze">
+                <button id="resetButton" type="reset">Reset</button>
+            </div>
+            </fieldset>
+        </form>
+    </section>
+
+    <footer>
+        <section class="Footer">
+            <div class="Links">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="../html/homepage.html">Home</a></li>
+                    <li><a href="../html/product.html">Products</a></li>
+                    <li><a href="../html/subscribe.html">Subscribe</a></li>
+                    <li><a href="../html/contact.html">Contact Us</a></li>
+                    <li><a href="../html/FAQs.html">FAQs</a></li>
+                </ul>
+            </div>
+
+            <img class="Donut" src="../images/products/chocolate hearted donut.png" alt="Chocolate heart shaped donut">
+
+            <div class="Contact">
+                <h2>Contact Us</h2>
+                <ul>
+                    <li>
+                        <address>Al Noor Street</address>
+                    </li>
+                    <li>
+                        <address>Doha, Qatar</address>
+                    </li>
+                    <li>+974 3452 9992</li>
+                    <li>info@sweetbakery-qatar.com</li>
+                </ul>
+            </div>
+        </section>
+        <p>Copyrights © 2024 Sweet Bakery. All Rights Reserved.</p>
+        <img class="Divider" src="../images/two ribbon divider.gif" alt="Two pink ribbon divider for decoration">
+        <noscript>Please enable javascript and refresh the page to continue!</noscript>
+    </footer>
+    
+    <script src="../javascript/subscribe.js"></script>
+
+</body>
+</html>

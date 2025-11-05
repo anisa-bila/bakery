@@ -1,0 +1,261 @@
+
+body{
+    width: 90%;
+    min-width: 800px;
+    max-width: 1200px;
+    margin: auto;
+    background-image: url(../images/background/Polka\ dots.png);
+    border: #7C4B36 8px solid;
+    border-radius: 10px;
+}
+
+p{
+    font-size: larger;
+}
+
+li{
+    font-size: larger;
+}
+
+label{
+    font-size: larger;
+}
+
+
+
+#Deco img{
+    width: 40%;
+    margin: auto;
+    display: block;
+    margin-bottom: 20px;
+}
+
+/* Top area */
+
+
+
+.Logo{
+    width: 5%;
+    margin: auto;
+    display: block;
+}
+
+.Ribbon{
+    width: 50%;
+    margin: auto;
+    display: block;
+}
+
+
+
+/* Header Logo */
+
+
+
+header{
+    margin: 0px;
+}
+
+.Top{
+    width: 100%;
+    margin-bottom: 0px;
+    padding: 0px;
+    background-color: #FFEBF9;
+}
+
+.Header{
+    width: 100%;
+    margin-bottom: -22px;
+    padding: 0px;
+}
+
+
+
+/* Navigation */
+
+
+
+nav ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    list-style-type: none;
+    padding: 10px;
+    background-color: #fef8fc;
+    width: 100%x;
+}
+
+nav ul li{
+    margin: 15px;
+    width: 80%;
+    font-weight: bold;
+    font-size: larger;
+    color: #FFEBF9;
+    text-align: center;
+    background-color: #835a50;
+    border-radius: 15px;
+    font-weight: lighter;
+}
+
+nav ul a{
+    color: #fef8fc;
+    font-size: larger;
+    text-decoration: none;
+}
+
+
+/* Forms */
+
+.Form h1{
+    text-align: center;
+}
+
+form{
+    border-radius: 20px;
+    width: 70%;
+    margin-top: 20px;
+    background-color: #fef8fc;
+    margin: auto;
+}
+
+input[type="submit"]{
+    border-radius: 10px;
+}
+
+legend{
+    font-size: x-large;
+    font-weight: bold;
+    padding: 7px;
+    color: white;
+    width: 97%;
+    background-color: #7C4B36;
+    border-radius: 15px;
+    text-align: center;
+}
+
+label{
+    text-align: left;
+}
+
+.Fieldset{
+    height: 100%;
+    border: 0px;
+    margin: auto;
+}
+
+fieldset{
+    border: none;
+}
+
+.Inputs{
+    text-align: right;
+    display: grid;
+    margin-left: 27%;
+    grid-template-columns: 2fr 2fr 2fr;
+}
+
+.Button{
+    text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 0px;
+    width: 30%;
+    margin: auto;
+}
+
+button{
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: large;
+    color: #53322a;
+    background-color: #F9D5DC;
+    border: 0px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.Button img{
+    display: block;
+    margin: auto;
+    width: 70%;
+}
+
+
+
+fieldset *{
+    margin: 5px;
+}
+
+span{
+    text-align: left;
+}
+
+#subscription{
+    width: 50%;
+    margin: auto;
+}
+
+
+/* Footer */
+
+
+
+/* Footer */
+
+.Footer{
+    margin: auto;
+    display: grid;
+    width: auto;
+    grid-template-columns: 3fr 1fr 3fr;
+    padding: 20px;
+}
+
+footer{
+    background-color: #fef8fc;
+    margin-top: 50px;
+}
+
+.Footer ul{
+    text-align: center;
+    list-style-type: none;
+    padding: 0px;
+}
+
+.Footer h2{
+    color: #7C4B36;
+    text-align: center;
+}
+
+footer p{
+    text-align: center;
+}
+
+footer .Divider{
+    width: 40%;
+    margin: auto;
+    display: block;
+    padding-bottom: 20px;
+}
+
+footer .Donut{
+    margin-top: 20px;
+    width: 100%;
+}
+
+
+footer a{
+    text-decoration: none;
+    color: black;
+}
+
+
+/* Javascript */
+
+
+
+noscript{
+    font-size: xx-large;
+    text-align: center;
+    margin: auto;
+    font-weight: bold;
+    width: 90%;
+}

@@ -1,0 +1,149 @@
+<!-- Anisa Salsabila, 60305460 
+    Project, Contact us-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Sweet Bakery</title>
+    <link rel="stylesheet" href="../css/contact.css">
+    <style>
+        html{
+            background-image: url(../images/background/pink\ bg.png);
+        }
+    </style>
+
+</head>
+<body>
+
+    <section class="Top">
+        <header>
+            <img class="Ribbon" src="../images/ribbon divider.png" alt="Ribbon Divider Decoration">
+            <img class="Header" src="../images/header.png" alt="The main logo of Sweet Bakery">
+        </header>
+    </section>
+
+
+    <nav>
+        <ul>
+            <li><a href="../html/homepage.html">Home</a></li>
+            <li><a href="../html/product.html">Products</a></li>
+            <li><a href="../html/subscribe.html">Subscribe</a></li>
+            <li><a href="../html/contact.html">Contact Us</a></li>
+            <li><a href="../html/FAQs.html">FAQs</a></li>
+        </ul>
+    </nav>
+
+    <section class="Form">
+        <form class="myForm" onsubmit="return validation_Form();" method="POST" action="https://sit.udst.edu.qa/processform.php">
+            <section class="form">
+            <div class="Address">
+                <legend id="Contact" style="margin: auto;">Contact Us !</legend>                    
+                <div>
+                    <ul>
+                        <li><address>Al Noor Street</address></li>
+                        <li><address>Doha, Qatar</address></li>
+                        <li><p>Hours of operation: 10AM - 1AM</p></li>
+                        <li><p>+974 3452 9992</p></li>
+                        <li><p>info@sweetbakery-qatar.com</p></li>
+                        <img src="../images/products/double chocolate cate preview.png" style="width: 65%; margin: auto;" alt="Double chocolate heart cake. On the left is the full cake and on the right is the slice, showing the inside">
+                    </ul>
+                </div>
+            </div>
+            <div class="Location">
+                <h1>Our Location:</h1>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3605.7887990513473!2d51.499131899999995!3d25.344867200000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dcbd0b462c7f%3A0x35f11b97a268a1c9!2sAl%20Noor%20St%2C%20Doha!5e0!3m2!1sen!2sqa!4v1732183196144!5m2!1sen!2sqa" width="550" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>            
+            </div>
+            </section>
+            <section class="Comments">
+                <fieldset class="Fieldset">
+                    <legend style="margin: auto;" >Leave a comment</legend>
+                    <section class="textInputs">
+                        <div>
+                            <div class="Inputs">
+                                <label for="Your name">Your full name</label>
+                                <input type="text" name="fullname" id="fullname" placeholder="full name" onblur="validation_Name()"> 
+                                <span id="errorMsgName"></span>
+                             </div>
+                             <br>
+                             <div class="Inputs">
+                                <label for="Your email">Your e-mail</label>
+                                <input type="email" name="email" id="email" placeholder="example@gmail.com" onblur="validation_Email()"> 
+                                <span id="errorMsgEmail"></span>
+                             </div>
+                        </div>
+                        <div>
+                            <textarea name="comment" id="comment" placeholder="Type your comment" onblur="validation_Comment()"></textarea>
+                        </div>
+                    </section>
+                    <section>
+                        <img class="Divider" style="width: 40%; margin-top: 25px;" src="../images/bow divider.png" alt="Pink bow divider decoration">
+                        <div class="Contact-preference">
+                            <h1>Method of Contact</h1>
+                            <label for="phone" style="font-size: large;" >phone call</label>
+                            <input type="radio" value="phone" id="phone" name="Contact">
+                            <label for="phone" style="font-size: large;">e-mail</label>
+                            <input type="radio" value="phone" id="phone" name="Contact">
+                        </div>
+                    </section>
+                </fieldset>
+            
+                <div class="Button">
+                    <button type="submit">Submit</button>
+                    <img width="70%" style="margin-top: 5px;" src="../images/products/chocolate with heart frosting.png" alt="Chocolate donut with pink heart glaze">
+                    <button id="resetButton" type="reset">Reset</button>
+                </div>
+                
+            </section>
+        </form>
+    </section>
+
+    <!-- <section id="Images">
+        <div>
+            <img src="../images/products/chocolate cake.png" alt="Chocolate cake with strawberries on top">
+            <img src="../images/products/heart shaped donut.png" alt="Heart shaped donut with pink frosting">
+            <img src="../images/products/chocolate.png" alt="Chocolates with pink filling">
+            <img src="../images/products/strawberry donut.png" alt="Circle donuts with strawberry frosting">
+        </div>
+    </section> -->
+
+    <footer>
+        <section class="Footer">
+            <div class="Links">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="../html/homepage.html">Home</a></li>
+                    <li><a href="../html/product.html">Products</a></li>
+                    <li><a href="../html/subscribe.html">Subscribe</a></li>
+                    <li><a href="../html/contact.html">Contact Us</a></li>
+                    <li><a href="../html/FAQs.html">FAQs</a></li>
+                </ul>
+            </div>
+
+            <img class="Donut" src="../images/products/chocolate hearted donut.png" alt="Chocolate heart shaped donut">
+
+            <div class="Contact">
+                <h2>Contact Us</h2>
+                <ul>
+                    <li>
+                        <address>Al Noor Street</address>
+                    </li>
+                    <li>
+                        <address>Doha, Qatar</address>
+                    </li>
+                    <li>+974 3452 9992</li>
+                    <li>info@sweetbakery-qatar.com</li>
+                </ul>
+            </div>
+        </section>
+        <p>Copyrights © 2024 Sweet Bakery. All Rights Reserved.</p>
+        <img class="Divider" src="../images/two ribbon divider.gif" alt="Two pink ribbons with pink lace as a divider for decoration">
+        <noscript>Please enable javascript and refresh the page to continue!</noscript>
+    </footer>
+
+
+    <script src="../javascript/contact.js"></script>
+    
+</body>
+</html>

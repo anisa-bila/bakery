@@ -1,0 +1,223 @@
+body{
+    width: 90%;
+    min-width: 800px;
+    max-width: 1200px;
+    margin: auto;
+    background-color: white;
+    border: #7C4B36 8px solid;
+    border-radius: 10px;
+}
+
+p{
+    font-size: larger;
+}
+
+li{
+    font-size: larger;
+}
+
+h1{
+    font-size: x-large;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    color: #7C4B36; 
+    text-align: center;
+}
+
+.Divider{
+    display: block;
+    width: 40%;
+    margin: auto;
+    margin-top: 17px;
+    margin-bottom: 20px;
+}
+
+
+
+/* Top area */
+
+
+
+.Logo{
+    width: 5%;
+    margin: auto;
+    display: block;
+}
+
+.Ribbon{
+    width: 50%;
+    margin: auto;
+    display: block;
+}
+
+
+
+/* Header Logo */
+
+
+
+header{
+    margin: 0px;
+}
+
+.Top{
+    width: 100%;
+    margin-bottom: 0px;
+    padding: 0px;
+    background-color: #FFEBF9;
+}
+
+.Header{
+    width: 100%;
+    margin-bottom: -22px;
+    padding: 0px;
+}
+
+
+
+/* Navigation */
+
+
+
+nav ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    list-style-type: none;
+    padding: 10px;
+    background-color: #fef8fc;
+    width: 100%x;
+}
+
+nav ul li{
+    margin: 15px;
+    width: 80%;
+    font-weight: bold;
+    font-size: larger;
+    color: #FFEBF9;
+    text-align: center;
+    background-color: #835a50;
+    border-radius: 15px;
+    font-weight: lighter;
+}
+
+nav ul a{
+    color: #fef8fc;
+    font-size: larger;
+    text-decoration: none;
+}
+
+
+/* FaQ drop down panels */
+
+
+/* Style the buttons that are used to open and close the accordion panel */
+
+button{
+    font-weight: bold;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+button img{
+    margin-top: -20px;
+    margin-bottom: 0;
+    width: 4%;
+    margin-left: 95%;
+}
+
+.accordion {
+    background-color: #F9D5DC;
+    color: #7C4B36; 
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    text-align: left;
+    border: none;
+    outline: none;
+    transition: 0.4s;
+  }
+  
+  /* Add a background color to the button if it is clicked on (add the .active class with JS), and when you move the mouse over it (hover) */
+  .active, .accordion:hover {
+    background-color: #f0bdc7;
+  }
+
+
+  .panel {
+    padding: 0 18px;
+    background-color: #fef8fc;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+  }
+
+  /* FaQ */
+
+.FaQ{
+    width: 80%;
+    margin: auto;
+    background-color: #FFEBF9;
+}
+
+
+/* Footer */
+
+
+.Footer{
+    margin: auto;
+    display: grid;
+    width: auto;
+    grid-template-columns: 3fr 1fr 3fr;
+    padding: 20px;
+}
+
+footer{
+    background-color: #fef8fc;
+}
+
+.Footer ul{
+    text-align: center;
+    list-style-type: none;
+    padding: 0px;
+}
+
+.Footer h2{
+    color: #7C4B36;
+    text-align: center;
+}
+
+footer p{
+    text-align: center;
+}
+
+footer .Divider{
+    width: 40%;
+    margin: auto;
+    display: block;
+    padding-bottom: 20px;
+}
+
+footer .Donut{
+    margin-top: 20px;
+    width: 100%;
+}
+
+
+footer a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+/* Javascript */
+
+
+noscript{
+    font-size: xx-large;
+    text-align: center;
+    margin: auto;
+    font-weight: bold;
+    width: 90%;
+}
+
